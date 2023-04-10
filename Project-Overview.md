@@ -26,10 +26,13 @@ The target image will be built with Buildroot.
 
 # Hardware Platform
 ## Intended Hardware Elements and Documentation
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+* **Raspberry Pi 3 Model B V1.2** (https://www.raspberrypi.com/products/raspberry-pi-3-model-b/). This board is one of the supported hardware platforms for the class and so the instructor has provided various resources about coming up to speed with the RPi and integrating it with buildroot.
+* **VEML7700** 16-bit resolution, i2c digital ambient light sensor (https://www.sparkfun.com/products/18981). This light sensor is supplied by sparkfun which also links to several useful pages of documentation including one for designing the sensor into an application (https://cdn.sparkfun.com/assets/3/6/b/a/1/VEML7700_Application_Note.pdf).
 
 ## Borrowed hardware
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+From the department I have borrowed: 
+(1) Raspberry Pi 3 Model B V1.2 
+(1) Micro SD card
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
