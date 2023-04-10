@@ -1,9 +1,23 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+## Synopsis
+This project will implement an i2c interface driver to an ambient light sensor in order to display 
+the ambient light in an area on a client computer using an extension of the existing AESD socket server application. It has possible applications in industrial automation and agriculture. 
 
+## Goals
+### Basic goals
+* Modify the target of the existing base AESD socket application to a Raspberry Pi Model 3 (RPi). Verify that the base AESD socket server application has been built for this new platform and can interface with a client by issuing netcat commands from the client to the RPi. 
+* Adapt an existing i2c Linux driver such that it can be built and integrated into the RPi image. 
+* Create a central control application or driver that will provide scheduling and timing for when to retrieve data from the light sensor and when to send it over the socket. 
+
+### Stretch goals 
+* Implement my own custom i2c driver from scratch rather than simply integrating an existing driver. 
+* Send ambient light sensor data to an MQTT broker rather than directly to clients. Prove that when a client connects to this broker, it receives the ambient light readings. 
+* Create a more appealing client UI rather than a simple terminal connection to the RPi for displaying ambient light readings. 
+
+## Motivation
+IoT remote monitoring is a hot topic in industry and the real-time information it provides can offer massive value to businesses. While remote monitoring would often be implemented with baremetal low-power implementations such as BLE, bluetooth mesh, or Thread this project will explore creating an IoT hub with a full linux-driven IP stack to relay light sensor data. Although for this project the RPi will only be interfaced with a single light sensor, in an industrial setting this could act as a hub offering a wider variety of IP options for various low power sensor nodes. One possible application of remote light sensing is in agriculture. By knowing the intensity of light at different positions on their farm at different times of the year, farmers could make more intelligent decisions about where and when to plant and harvest each crop. Another possible application is in industrial/building automation. For example businesses can choose to turn off overhead lights when adequate light is being provided from windows. 
+
+## Block Diagram
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
