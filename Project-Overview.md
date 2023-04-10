@@ -16,6 +16,10 @@ the ambient light in an area on a client computer using an extension of the exis
 * Create a more appealing client UI rather than a simple terminal connection to the RPi for displaying ambient light readings. 
 * Implement a write command that the client can issue to the RPi to alter system parameters. For example, issue a command RATE_CHANGE:x, where x will specify a new frequency for the server to send light readings. 
 
+### Contingency Plan for Goals
+* If there is an issue with the light sensor, i2c driver, or integration, dummy light sensor data can be periodically sent to at least show server IP function is working correctly. 
+* If there is an issue with server IP function such as sending data over a socket from the RPi, light sensor data can instead be displayed via a monitor connected to the RPi. 
+
 ## Motivation
 IoT remote monitoring is a hot topic in industry and the real-time information it provides can offer massive value to businesses. While remote monitoring would often be implemented with baremetal low-power implementations such as BLE, bluetooth mesh, or Thread this project will explore creating an IoT hub with a full linux-driven IP stack to relay light sensor data. Although for this project the RPi will only be interfaced with a single light sensor, in an industrial setting this could act as a hub offering a wider variety of IP options for various low power sensor nodes. One possible application of remote light sensing is in agriculture. By knowing the intensity of light at different positions on their farm at different times of the year, farmers could make more intelligent decisions about where and when to plant and harvest each crop. Another possible application is in industrial/building automation. For example businesses can choose to turn off overhead lights when adequate light is being provided from windows. 
 
@@ -31,24 +35,34 @@ The target image will be built with Buildroot.
 
 ## Borrowed hardware
 From the department I have borrowed: 
+
 (1) Raspberry Pi 3 Model B V1.2 
+
 (1) Micro SD card
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+In addition to the base platform buildroot/yocto packages already used in assignments, I will likely incorporate: 
+* A Linux i2c driver library or tutorial such as (https://docs.kernel.org/i2c/writing-clients.html), (https://embetronicx.com/tutorials/linux/device-drivers/i2c-linux-device-driver-using-raspberry-pi/), or similar. **NOTE:** It is a stretch goal of mine to implement from scratch my own bit-banged i2c driver so time-allowing, I would no longer need to rely on these libraries/resources.
+* If the MQTT stretch goal is implemented, the content from (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/MQTT-Python-Example) will likely be used or referenced. 
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+* Initially, I hope to use the aesdsocket and aesdchar components from my previous assignments in their entirety to get a basic image up and running on the RPi. Later, I will likely alter these components to only send the most recent light sensor value and to send the value based on the central control application rather than whenever a user sends a newline over the socket. 
+* I will start with my existing buildroot implementation from assignment9 as the base for my buildroot repository and will modify it to build for the new target and incorporate the new necessary scripts. 
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+## New Content Discussed in Class
+* MQTT server 
+
+## New Content not Discussed in Class
+* I2C driver
+* Targeting a Raspberry Pi 
+* Control Application for real-time transfer of data from server to client
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+* I am not basing this on any content from previous semesters or any of my other classes. I am however incorporating elements of previous AESD assignments of mine as discussed above.
 
 # Source Code Organization
-TBD: Modify the content below:
-
 Buildroot or Yocto Repository will be hosted at [TBD]
 
 ApplicationX code will be hosted in in a repository at [TBD]
