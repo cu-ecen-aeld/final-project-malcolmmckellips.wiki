@@ -64,11 +64,11 @@ In addition to the base platform buildroot/yocto packages already used in assign
 * I am not basing this on any content from previous semesters or any of my other classes. I am however incorporating elements of previous AESD assignments of mine as discussed above.
 
 # Source Code Organization
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-project-malcolmmckellips)
 
-ApplicationX code will be hosted in in a repository at [TBD]
+I2C and control code will be hosted in in a repository at 
 
-We request X additional repositories for application Y and Z.
+Project Page will be hosted at 
 
 ## Team project members:
 * Malcolm McKellips (Only member: will implement all elements of OS, software, hardware)
