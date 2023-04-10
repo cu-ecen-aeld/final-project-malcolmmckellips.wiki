@@ -24,6 +24,8 @@ the ambient light in an area on a client computer using an extension of the exis
 IoT remote monitoring is a hot topic in industry and the real-time information it provides can offer massive value to businesses. While remote monitoring would often be implemented with baremetal low-power implementations such as BLE, bluetooth mesh, or Thread this project will explore creating an IoT hub with a full linux-driven IP stack to relay light sensor data. Although for this project the RPi will only be interfaced with a single light sensor, in an industrial setting this could act as a hub offering a wider variety of IP options for various low power sensor nodes. One possible application of remote light sensing is in agriculture. By knowing the intensity of light at different positions on their farm at different times of the year, farmers could make more intelligent decisions about where and when to plant and harvest each crop. Another possible application is in industrial/building automation. For example businesses can choose to turn off overhead lights when adequate light is being provided from windows. 
 
 ## Block Diagram
+![](https://github.com/cu-ecen-aeld/final-project-malcolmmckellips/blob/master/img/cropped-diagram.png)
+Above is the general hardware block diagram. Note the dotted border on the MQTT broker indicating it is a stretch goal element. If it is not incorporated, the TCP/IP socket will be directly between the Raspberry Pi and the host computer client. 
 
 # Target Build System
 The target image will be built with Buildroot. 
