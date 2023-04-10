@@ -66,9 +66,9 @@ In addition to the base platform buildroot/yocto packages already used in assign
 # Source Code Organization
 Buildroot or Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-project-malcolmmckellips)
 
-I2C and control code will be hosted in in a repository at 
+I2C and control code will be hosted in a repository at 
 
-Project Page will be hosted at 
+Project Page will be hosted in a repository at https://github.com/users/malcolmmckellips/projects/1
 
 ## Team project members:
 * Malcolm McKellips (Only member: will implement all elements of OS, software, hardware)
