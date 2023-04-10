@@ -46,7 +46,6 @@ In addition to the base platform buildroot/yocto packages already used in assign
 * If the MQTT stretch goal is implemented, the content from (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/MQTT-Python-Example) will likely be used or referenced. 
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
 * Initially, I hope to use the aesdsocket and aesdchar components from my previous assignments in their entirety to get a basic image up and running on the RPi. Later, I will likely alter these components to only send the most recent light sensor value and to send the value based on the central control application rather than whenever a user sends a newline over the socket. 
 * I will start with my existing buildroot implementation from assignment9 as the base for my buildroot repository and will modify it to build for the new target and incorporate the new necessary scripts. 
 
