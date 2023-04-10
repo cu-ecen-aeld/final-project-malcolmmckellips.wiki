@@ -74,4 +74,4 @@ Project Page will be hosted at
 * Malcolm McKellips (Only member: will implement all elements of OS, software, hardware)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+(https://github.com/users/malcolmmckellips/projects/1/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C39108331%2C%22Labels%22%5D&groupedBy%5BcolumnId%5D=39108331)
