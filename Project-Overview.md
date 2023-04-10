@@ -5,7 +5,7 @@ the ambient light in an area on a client computer using an extension of the exis
 
 ## Goals
 ### Basic goals
-* Modify the target of the existing base AESD socket application to a Raspberry Pi Model 3 (RPi). Verify that the base AESD socket server application has been built for this new platform and can interface with a client by issuing netcat commands from the client to the RPi. 
+* Modify the existing base AESD socket application to target a Raspberry Pi Model 3 (RPi). Verify that the base AESD socket server application has been built for this new platform and can interface with a client by issuing netcat commands from the client to the RPi. 
 * Adapt an existing i2c Linux driver such that it can be built and integrated into the RPi image. Route physical connections from the RPi to an i2c ambient light sensor to receive ambient light readings via this i2c Linux driver.
 * Create a central control application or driver that will provide scheduling and timing for when to retrieve data from the light sensor and when to send it over the socket. 
 * Receive and display light sensor readings on a client application connected to the server. 
