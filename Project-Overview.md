@@ -75,3 +75,9 @@ Project Page will be hosted in a repository at (https://github.com/users/malcolm
 
 # Schedule Page
 (https://github.com/users/malcolmmckellips/projects/1/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C39108331%2C%22Labels%22%5D&groupedBy%5BcolumnId%5D=39108331)
+
+# Progress in Sprint 1
+* All parts have been ordered and received
+* Initial buildroot repository has been set up and an initial build has successfully built
+* SD card has been formatted and loaded with buildroot image. Image successfully boots buildroot linux instance on RPi. 
+* AESD socket server and aesdchar driver have been verified on RPi by connecting to them over netcat from VM and issuing writes to the client and receiving expected response. 
