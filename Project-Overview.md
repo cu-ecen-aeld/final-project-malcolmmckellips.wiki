@@ -66,7 +66,7 @@ In addition to the base platform buildroot/yocto packages already used in assign
 # Source Code Organization
 Buildroot or Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-project-malcolmmckellips)
 
-I2C and control code will be hosted in a repository at (https://github.com/malcolmmckellips/aesd-final-project-source)
+I2C and control code will be hosted in a repository at (https://github.com/cu-ecen-aeld/assignments-3-and-later-malcolmmckellips)
 
 Project Page will be hosted in a repository at (https://github.com/users/malcolmmckellips/projects/1)
 
@@ -81,3 +81,11 @@ Project Page will be hosted in a repository at (https://github.com/users/malcolm
 * Initial buildroot repository has been set up and an initial build has successfully built
 * SD card has been formatted and loaded with buildroot image. Image successfully boots buildroot linux instance on RPi. 
 * AESD socket server and aesdchar driver have been verified on RPi by connecting to them over netcat from VM and issuing writes to the client and receiving expected response. 
+
+# Progress in Sprint 2
+* VEML7700 has had necessary hardware adaptations to interface with RPi (4-pin header soldered on, jumper wires connecting to breakout header on RPi for 3.3V power, SDA, SCL, and GND)
+* I2C tools and drivers have been added and formatted in Buildroot config and RPi Firmware Config
+* Init scripts updated to load modules and instantiate i2c-1 device driver at boot on RPi
+* Correct identification of VEML7700 has been verified with i2cdetect from i2c-tools library
+* Userspace program created to use the i2c driver to interface with VEML7700 and print LUX values every second
+* Userspace program verified by shining light at sensor and observing large LUX increase and then covering sensor and observing LUX decrease. 
