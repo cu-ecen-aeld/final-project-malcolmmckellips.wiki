@@ -90,7 +90,7 @@ Project Page will be hosted in a repository at (https://github.com/users/malcolm
 * Userspace program created to use the i2c driver to interface with VEML7700 and print LUX values every second
 * Userspace program verified by shining light at sensor and observing large LUX increase and then covering sensor and observing LUX decrease. 
 
-* Progress in Sprint 3
+# Progress in Sprint 3
 * Integrated I2C program with socket/aesdchar programs to allow users to get 10 most recent lux values by issuing a write to the socket connection with a raspberry pi. 
 * Explored MQTT. Set up an MQTT cluster on HiveMQ and created client credentials. 
 * Demonstrated simple publish/subscribe to the HiveMQ MQTT cluster using paho mqtt c from ubuntu host. 
