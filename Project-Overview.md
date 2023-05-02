@@ -43,9 +43,9 @@ From the department I have borrowed:
 (1) Micro SD card
 
 # Open Source Projects Used
-In addition to the base platform buildroot/yocto packages already used in assignments, I will likely incorporate: 
-* A Linux i2c driver library or tutorial such as (https://docs.kernel.org/i2c/writing-clients.html), (https://embetronicx.com/tutorials/linux/device-drivers/i2c-linux-device-driver-using-raspberry-pi/), or similar. **NOTE:** It is a stretch goal of mine to implement from scratch my own bit-banged i2c driver so time-allowing, I would no longer need to rely on these libraries/resources.
-* If the MQTT stretch goal is implemented, the content from (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/MQTT-Python-Example) will likely be used or referenced. 
+* i2c example implementations: 1) https://forums.raspberrypi.com/viewtopic.php?t=301652 2) https://raspberry-projects.com/pi/programming-in-c/i2c/using-the-i2c-interface
+* Paho c library: https://www.eclipse.org/paho/index.php?page=clients/c/index.php
+* MQTT Broker, cluster, web client, and paho C instructions/code: https://console.hivemq.cloud
 
 # Previously Discussed Content
 * Initially, I hope to use the aesdsocket and aesdchar components from my previous assignments in their entirety to get a basic image up and running on the RPi. Later, I will likely alter these components to only send the most recent light sensor value and to send the value based on the central control application rather than whenever a user sends a newline over the socket. 
@@ -89,3 +89,9 @@ Project Page will be hosted in a repository at (https://github.com/users/malcolm
 * Correct identification of VEML7700 has been verified with i2cdetect from i2c-tools library
 * Userspace program created to use the i2c driver to interface with VEML7700 and print LUX values every second
 * Userspace program verified by shining light at sensor and observing large LUX increase and then covering sensor and observing LUX decrease. 
+
+* Progress in Sprint 3
+* Integrated I2C program with socket/aesdchar programs to allow users to get 10 most recent lux values by issuing a write to the socket connection with a raspberry pi. 
+* Explored MQTT. Set up an MQTT cluster on HiveMQ and created client credentials. 
+* Demonstrated simple publish/subscribe to the HiveMQ MQTT cluster using paho mqtt c from ubuntu host. 
+* Attempted to integrate MQTT into raspberry pi (failed). Successfully got dynamic libs for paho mqtt c in the raspberry pi, but when trying to build the mqtt test application and load it on the RPi, buildroot gave error that all of the mqtt functions were undefined. 
