@@ -3,6 +3,9 @@
 This project will implement an i2c interface driver to an ambient light sensor in order to display 
 the ambient light in an area on a client computer using an extension of the existing AESD socket server application. It has possible applications in industrial automation and agriculture. 
 
+#Demo Video 
+Please see this [link](https://github.com/cu-ecen-aeld/final-project-malcolmmckellips/wiki/Malcolm's-Final-Project-Video) for the demo video and outline page. 
+
 ## Goals
 ### Basic goals
 * Modify the existing base AESD socket application to target a Raspberry Pi Model 3 (RPi). Verify that the base AESD socket server application has been built for this new platform and can interface with a client by issuing netcat commands from the client to the RPi. 
