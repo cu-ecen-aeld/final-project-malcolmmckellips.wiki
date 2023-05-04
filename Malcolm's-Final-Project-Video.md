@@ -6,9 +6,11 @@ This page provide's an overview of Malcolm's contribution to the AESD Final Proj
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Running I2C light sensing program on the Raspberry Pi (I2C device is automatically loaded at boot, but userspace program "i2cioctl" is run manually on Raspberry Pi). 
+* Displaying light sensor data from the Raspberry Pi Linux instance on a monitor and altering the light value with a flashlight. 
+* Connecting to the Raspberry Pi via a socket connection from an Ubuntu host.
+* Writing to the socket connection with the Ubuntu host to fetch the most recent 10 light valuesand altering the values with a flashlight. 
+* Using a HiveMQ cluster with their provided test code for Paho C to publish a message to the cluster from the Ubuntu host and viewing the sent message on a web client subscribed to the same topic. 
 
 ## Challenges
 My most difficult challenges when implementing this project were:
